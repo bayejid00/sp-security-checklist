@@ -6,8 +6,10 @@
   "license": "GPL-2.0-or-later",
   "private": true,
   "scripts": {
-    "build": "wp-scripts build",
-    "start": "wp-scripts start",
+    "build": "wp-scripts build && sass src/style.scss build/style-index.css --no-source-map && sass src/style.scss build/style-index-rtl.css --no-source-map",
+    "start": "wp-scripts start && npm run build:css",
+    "build:css": "sass src/style.scss build/style-index.css --no-source-map && sass src/style.scss build/style-index-rtl.css --no-source-map",
+    "watch:css": "sass src/style.scss build/style-index.css --watch",
     "lint:js": "wp-scripts lint-js",
     "lint:css": "wp-scripts lint-style",
     "format": "wp-scripts format",

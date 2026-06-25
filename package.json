@@ -1,0 +1,20 @@
+{
+  "name": "sp-security-checklist",
+  "version": "1.0.0",
+  "description": "Security QA checklist Gutenberg block for ShapedPlugin plugin development",
+  "author": "ShapedPlugin LLC",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js",
+    "lint:css": "wp-scripts lint-style",
+    "format": "wp-scripts format",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.27.0",
+    "sass": "^1.101.0"
+  }
+}

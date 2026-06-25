@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sp/security-checklist",
+	"version": "1.0.0",
+	"title": "SP Security Checklist",
+	"category": "widgets",
+	"icon": "shield",
+	"description": "Interactive security QA checklist for WordPress plugin development — Pre-commit and WordPress.org submission stages.",
+	"keywords": [ "security", "checklist", "qa", "woocommerce", "gutenberg", "shapedplugin" ],
+	"textdomain": "sp-security-checklist",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Plugin Security Checklist"
+		},
+		"showPrecommit": {
+			"type": "boolean",
+			"default": true
+		},
+		"showWporg": {
+			"type": "boolean",
+			"default": true
+		},
+		"accentColor": {
+			"type": "string",
+			"default": "#1D9E75"
+		},
+		"showProgress": {
+			"type": "boolean",
+			"default": true
+		},
+		"showFilters": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"background": true,
+			"text": false
+		},
+		"spacing": {
+			"padding": true,
+			"margin": true
+		},
+		"typography": {
+			"fontSize": false
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

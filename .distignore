@@ -1,0 +1,11 @@
+# Development files — excluded from plugin zip / SVN commit
+.git
+.gitignore
+.distignore
+node_modules
+src
+webpack.config.js
+package.json
+package-lock.json
+*.scss
+*.map
